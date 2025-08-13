@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DJ Edvin</title>
+<style>
+  body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #0b0b0e;
+    color: white;
+  }
+  .hero {
+    position: relative;
+    height: 100vh;
+    background: url('IMG_8068.jpeg') no-repeat center center/cover;
+  }
+  .overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+  }
+  .text {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 4rem;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    text-align: center;
+  }
+  header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    background: rgba(0, 0, 0, 0.5);
+  }
+  header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1rem;
+    font-weight: 500;
+  }
+  header nav a:hover {
+    color: #f0c330;
+  }
+  section {
+    padding: 4rem 2rem;
+    max-width: 1000px;
+    margin: auto;
+  }
+  h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+  .card {
+    background: #121218;
+    padding: 1.5rem;
+    border-radius: 8px;
+  }
+  iframe {
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+  }
+  form input, form textarea {
+    padding: 0.8rem;
+    border-radius: 4px;
+    border: none;
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+  .btn {
+    padding: 0.8rem 1.2rem;
+    border: 1px solid white;
+    color: white;
+    background: none;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  .btn:hover {
+    background: white;
+    color: black;
+  }
+  footer {
+    padding: 1rem;
+    text-align: center;
+    background: #0b0b0e;
+    font-size: 0.9rem;
+    color: #aaa;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div><strong>DJ Edvin</strong></div>
+  <nav>
+    <a href="#gigs">Spelningar</a>
+    <a href="#mixes">Mixar</a>
+    <a href="#contact">Kontakt</a>
+  </nav>
+</header>
+<div class="hero">
+  <div class="overlay"></div>
+  <div class="text">DJ Edvin</div>
+</div>
+<section id="gigs">
+  <h2>Kommande spelningar</h2>
+  <div class="grid">
+    <div class="card">15 sep – Slakthuset, Stockholm</div>
+    <div class="card">28 sep – Yaki-Da, Göteborg</div>
+    <div class="card">12 okt – KB, Malmö</div>
+  </div>
+</section>
+<section id="mixes">
+  <h2>Senaste mixar</h2>
+  <div class="grid">
+    <div class="card">
+      <iframe src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/13158665" allow="autoplay"></iframe>
+    </div>
+    <div class="card">
+      <iframe src="https://open.spotify.com/embed/playlist/37i9dQZF1DXa8NOEUWPn9W"></iframe>
+    </div>
+  </div>
+</section>
+<section id="contact">
+  <h2>Kontakta mig</h2>
+  <form>
+    <input type="text" name="name" placeholder="Ditt namn" required>
+    <input type="email" name="email" placeholder="Din e-post" required>
+    <textarea name="message" placeholder="Meddelande" rows="5"></textarea>
+    <button type="submit" class="btn">Skicka</button>
+  </form>
+</section>
+<footer>
+  © 2025 DJ Edvin — Minimalistisk design med musik i fokus
+</footer>
+</body>
+</html>
